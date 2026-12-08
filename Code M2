@@ -4,6 +4,12 @@ application_file = "applications.txt"
 document_file = "document.txt"
 application_status= ("in progress", "not started", "submitted")
 
+#number of lines for each function
+
+university_lines= 4
+
+#ALL CLASSES: 
+
 class Myuniversitylist(name, deadline, country, decision_track):
   def __init__(self, university_name, deadline, university_country, decision_track):
       self.university_name= university_name
